@@ -1,4 +1,5 @@
 node_modules/
+.env
 git add .gitignore.env
 playwright-report/
 test-results/
