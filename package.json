@@ -1,0 +1,21 @@
+{
+  "name": "futuretech-playwright-ecommerce-sample",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Independent Playwright TypeScript e-commerce practice project",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^22.0.0",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.7.0"
+  }
+}

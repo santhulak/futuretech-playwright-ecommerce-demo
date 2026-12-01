@@ -1,0 +1,12 @@
+{
+  "standardUser": {
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "purpose": "Public SauceDemo practice account only"
+  },
+  "invalidUser": {
+    "username": "invalid_user_example",
+    "password": "invalid_password_example",
+    "purpose": "Synthetic invalid credentials for negative test"
+  }
+}
